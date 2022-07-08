@@ -50,11 +50,11 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "node Backend/server.js",
+    "start": "node init && node Backend/server.js",
     "server": "nodemon BackEnd/server.js",
     "client": "npm start --prefix frontend",
     "import": "node BackEnd/seederScript.js",
-    "dev": "concurrently \"npm run server\" \"npm run client\""
+    "dev": "node init && concurrently \"npm run server\" \"npm run client\""
   },
   "eslintConfig": {
     "extends": [
